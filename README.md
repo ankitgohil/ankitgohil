@@ -3,6 +3,14 @@ I'm a senior Laravel developer at Axone Infotech in Surat, with nearly 7 years i
 
 **Featured project:** [laravel-api-responder](https://github.com/ankitgohil/laravel-api-responder): consistent JSON API responses for Laravel 12 and 13, tested with GitHub Actions.
 
+**Projects I've worked on**
+
+- ERP: Production, Extrusion, Home Automation Industry, Solar, Solar EPC and Jewellery
+- Business applications: CRM, Club Management, Restaurant POS and hospitality projects
+- Automation tools: WhatsApp and mail automation
+- Websites: E-commerce and Import/Export
+- Platforms: Zoho Creator
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ankit-gohil-laravel) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/14512550/ankit-gohil) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ankitgo30470011) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/ankitntg) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ankit.in1184@gmail.com)
 
