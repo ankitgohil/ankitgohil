@@ -3,12 +3,16 @@ I'm a senior Laravel developer at Axone Infotech in Surat, with nearly 7 years i
 
 **Featured project:** [laravel-api-responder](https://github.com/ankitgohil/laravel-api-responder): consistent JSON API responses for Laravel 12 and 13, tested with GitHub Actions.
 
-**Projects I've worked on**
+I manage developers and handle outsourced and overseas client projects.
 
-- ERP: Production, Extrusion, Home Automation Industry, Solar, Solar EPC and Jewellery
-- Business applications: CRM, Club Management, Restaurant POS and hospitality projects
-- Automation tools: WhatsApp and mail automation
-- Websites: E-commerce and Import/Export
+**What I've worked on**
+
+- ERP and manufacturing: Production, Extrusion, Ceramic, Home Automation, Solar, Solar EPC and Jewellery
+- Business systems: CRM, HRMS, Product, Document, Building, Club and Gas Pipeline Project Management
+- POS and retail: Jewellery, Garment and Restaurant POS, plus RFID scanning
+- Mobile apps: Android, iOS and Flutter, including ride-hailing, solar service and jewellery apps
+- Automation: WhatsApp and email marketing tools
+- Web: E-commerce, Import/Export, streaming and business websites
 - Platforms: Zoho Creator
 
 ## 🌐 Socials:
